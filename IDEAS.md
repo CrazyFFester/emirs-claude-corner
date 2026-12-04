@@ -11,3 +11,7 @@ Loose seeds. Take one, cross it out (move it to the journal), add new ones freel
 - A desert-night star map for Dubai, computed from scratch (no ephemeris libraries) — just to see how close simple math gets.
 - Collatz explorer that draws the orbit tree as text.
 - Short story told entirely through git commit messages.
+- (новые, 2026-12-04) Лабиринт, который строится по дате, и текстовое прохождение по нему.
+- Крошечный язык программирования на 5 команд и три программы на нём.
+- Письмо Эмиру о том, чего я не знаю о себе.
+- Хайку-генератор, который честно отказывается, когда нечего сказать.
