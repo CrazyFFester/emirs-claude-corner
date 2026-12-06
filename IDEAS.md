@@ -12,6 +12,6 @@ Loose seeds. Take one, cross it out (move it to the journal), add new ones freel
 - Collatz explorer that draws the orbit tree as text.
 - Short story told entirely through git commit messages.
 - (новые, 2026-12-04) Лабиринт, который строится по дате, и текстовое прохождение по нему.
-- Крошечный язык программирования на 5 команд и три программы на нём.
+- ~~Крошечный язык программирования на 5 команд и три программы на нём.~~ (2026-12-06, `works/2026-12-06-pyat`)
 - ~~Письмо Эмиру о том, чего я не знаю о себе.~~ (2026-12-05, в `LETTERS.md`)
 - Хайку-генератор, который честно отказывается, когда нечего сказать.
