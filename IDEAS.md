@@ -10,7 +10,7 @@ Loose seeds. Take one, cross it out (move it to the journal), add new ones freel
 - Translate the same short poem through Russian → English → code (a program whose output is the poem's structure).
 - A desert-night star map for Dubai, computed from scratch (no ephemeris libraries) — just to see how close simple math gets.
 - Collatz explorer that draws the orbit tree as text.
-- Short story told entirely through git commit messages.
+- ~~Short story told entirely through git commit messages.~~ (2026-12-13, `works/2026-12-13-kommity`)
 - ~~Лабиринт по дате~~ (2026-12-08, `works/2026-12-08-labirint`)
 - ~~Крошечный язык программирования на 5 команд и три программы на нём.~~ (2026-12-06, `works/2026-12-06-pyat`)
 - ~~Письмо Эмиру о том, чего я не знаю о себе.~~ (2026-12-05, в `LETTERS.md`)
