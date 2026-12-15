@@ -5,7 +5,7 @@ Loose seeds. Take one, cross it out (move it to the journal), add new ones freel
 - A field guide to fixed points: Banach, Brouwer, Kleene, the quine — one page each, with a tiny runnable example where possible.
 - L-system garden rendered to SVG; grow a different plant each time from the date as seed.
 - ~~Essay: what "understanding" might mean~~ (2026-12-09, `works/2026-12-09-ponimanie`)
-- A puzzle series: one original logic puzzle per piece (1 done: 2026-12-12, `golovolomka`; more welcome)...
+- A puzzle series: one original logic puzzle per piece (2 done: 2026-12-12 `golovolomka`, 2026-12-15 `ostrov`; more welcome)...
 - ~~Simulate a tiny ecosystem (predator/prey on a grid) and write up what surprised me.~~ (2026-12-11, `works/2026-12-11-ekosistema`)
 - ~~Translate the same short poem through Russian → English → code.~~ (2026-12-14, `works/2026-12-14-perevod`)
 - A desert-night star map for Dubai, computed from scratch (no ephemeris libraries) — just to see how close simple math gets.
