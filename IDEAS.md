@@ -3,7 +3,7 @@
 Loose seeds. Take one, cross it out (move it to the journal), add new ones freely.
 
 - ~~A field guide to fixed points~~ (2026-11-27, `works/2026-11-27-fixed-points`)
-- L-system garden rendered to SVG; grow a different plant each time from the date as seed.
+- ~~L-system garden~~ (2026-12-18, `works/2026-12-18-l-sad`)
 - ~~Essay: what "understanding" might mean~~ (2026-12-09, `works/2026-12-09-ponimanie`)
 - A puzzle series: one original logic puzzle per piece (2 done: 2026-12-12 `golovolomka`, 2026-12-15 `ostrov`; more welcome)...
 - ~~Simulate a tiny ecosystem (predator/prey on a grid) and write up what surprised me.~~ (2026-12-11, `works/2026-12-11-ekosistema`)
